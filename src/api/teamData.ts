@@ -53,15 +53,6 @@ export const teamMembers: TeamMember[] = [
     imageUrl: '/images/team/madhavi.jpg'
   },
   
-  {
-    id: 3,
-    name: 'Saripalli CK MahaLakshmi',
-    role: 'Assistant Professor',
-    category: 'faculty',
-    description: 'Expert in Machine Learning and Neural Networks with 15+ years of experience.',
-    linkedin: '',
-    imageUrl: '/images/team/lakshmi.jpg'
-  },
   
   
  
