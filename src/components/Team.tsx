@@ -25,7 +25,7 @@ import { CardContainer, CardBody, CardItem } from './ui/3d-card';
 const categories = [
 
   { id: 'faculty', label: 'Department Faculty' },
-  { id: 'core2026', label: 'Core Team (2026-2027)' },
+  { id: 'core2026', label: 'Core Team' },
   { id: 'pastmembers', label: 'Past Members - 2025-26' },
   { id: 'pastcoordinators', label: 'Past Coordinators' },
 ];
@@ -58,13 +58,13 @@ export default function Team() {
     activeCategory === 'pastmembers'
       ? member.category === 'core' || member.category === 'pastmembers'
       : activeCategory === 'core2026'
-        ? member.category === 'core2026leads' || member.category === 'core2026teams'
+        ? member.category === 'core2026leads' || member.category === 'core2026teams' || member.category === 'Core Team (2026\u20132027)'
       : member.category === activeCategory
   );
   const memberSections = activeCategory === 'core2026'
     ? [
-        { id: 'leads', title: 'Leads', members: teamMembers.filter((member) => member.category === 'core2026leads') },
-        { id: 'teams', title: 'Teams', members: teamMembers.filter((member) => member.category === 'core2026teams') },
+        { id: 'leads', title: 'Leads', members: teamMembers.filter((member) => member.category === 'core2026leads' || (member.category === 'Core Team (2026\u20132027)' && (member.role === 'Vice President' || member.role === 'Joint Secretary'))) },
+        { id: 'teams', title: 'Teams', members: teamMembers.filter((member) => member.category === 'core2026teams' || (member.category === 'Core Team (2026\u20132027)' && member.role !== 'Vice President' && member.role !== 'Joint Secretary')) },
       ]
     : [{ id: activeCategory, title: '', members: teamMembers }];
 
@@ -856,6 +856,12 @@ export default function Team() {
             </motion.button>
           ))}
         </motion.div>
+
+        {activeCategory === 'core2026' && (
+          <h2 className="text-center text-4xl md:text-5xl font-bold mb-12 bg-gradient-to-r from-[#0891b2] to-[#059669] bg-clip-text text-transparent">
+            2026-2027
+          </h2>
+        )}
 
         {/* Team Grid */}
         {memberSections.map((section) => (

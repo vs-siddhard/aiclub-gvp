@@ -291,6 +291,168 @@ export const teamMembers: TeamMember[] = [
     imageUrl: '/images/team/prabhas.jpeg'
   },
   {
+    id: 38,
+    name: 'Mohan Sai Krishna',
+    role: 'Vice President',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Supports strategic planning and leads club initiatives while coordinating with the core team.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 39,
+    name: 'Sarvani Polam',
+    role: 'Joint Secretary',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Assists in governance, documentation, and seamless coordination of club activities.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 40,
+    name: 'Chaitanya',
+    role: 'Technical Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Contributes technical expertise to develop and support AI club projects and events.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 41,
+    name: 'Likitha',
+    role: 'Technical Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Supports technical implementation and helps deliver reliable club initiatives.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 42,
+    name: 'Karthikeya',
+    role: 'Technical Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Builds solutions and provides technical support for workshops and projects.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 43,
+    name: 'D. Hiranmai',
+    role: 'Editorial Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Creates clear, engaging written content and maintains editorial quality across club communications.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 44,
+    name: 'T. Jaswanth',
+    role: 'Editorial Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Reviews and crafts content that communicates club activities effectively to the community.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 45,
+    name: 'M. Sowmya',
+    role: 'Editorial Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Develops accurate, polished editorial material for events and club publications.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 46,
+    name: 'Padmalochan',
+    role: 'Creative Content Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Produces creative visual and digital content that strengthens the club brand.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 47,
+    name: 'Nischal',
+    role: 'Creative Content Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Contributes original designs and engaging media for club campaigns and events.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 48,
+    name: 'Sohit Kumar',
+    role: 'Creative Content Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Creates compelling content and visuals to highlight club initiatives and achievements.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 49,
+    name: 'Vishnu',
+    role: 'Logistics Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Coordinates resources, schedules, and operational requirements for club events.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 50,
+    name: 'Likith',
+    role: 'Logistics Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Supports event planning and ensures logistical arrangements run smoothly.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 51,
+    name: 'D. Thanushya',
+    role: 'Logistics Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Assists with event coordination, hospitality, and on-ground operational support.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 52,
+    name: 'L. Eswara Lakshmi',
+    role: 'Logistics Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Organizes logistics and helps deliver a smooth experience for participants and organizers.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 53,
+    name: 'Hemanth',
+    role: 'PR and Media Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Manages public outreach and promotes club activities through effective media engagement.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 54,
+    name: 'Dharma Teja',
+    role: 'PR and Media Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Supports communications and builds engagement across media and community channels.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
+    id: 55,
+    name: 'Farhan',
+    role: 'PR and Media Team',
+    category: 'Core Team (2026\u20132027)',
+    description: 'Coordinates media outreach and helps share the club mission with a wider audience.',
+    linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
+    imageUrl: ''
+  },
+  {
     id: 36,
     name: 'Mr.B.Ajay Ram',
     role: 'Assistant Professor',
@@ -308,5 +470,6 @@ export const teamMembers: TeamMember[] = [
     linkedin: '',
     imageUrl: '/images/team/sitasirisha.jpeg'
 
-  }
+  },
+  
 ];
