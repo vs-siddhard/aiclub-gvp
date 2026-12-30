@@ -441,7 +441,7 @@ export const teamMembers: TeamMember[] = [
     category: 'core2026teams',
     description: 'Supports communications and builds engagement across media and community channels.',
     linkedin: 'https://www.linkedin.com/in/dharma-teja-pasumarthi-533581377?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    imageUrl: ''
+    imageUrl: '/images/team/p-dharma-teja.jpg'
   },
   {
     id: 55,
