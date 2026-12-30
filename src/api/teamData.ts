@@ -432,7 +432,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Manages public outreach and promotes club activities through effective media engagement.',
     linkedin: 'https://www.linkedin.com/in/hemanth-sanneganti-5b420038a?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    imageUrl: '/images/team/sanneganti-hemanth.jpg'
+    imageUrl: '/images/team/sanneganti-hemanth-profile.jpg'
   },
   {
     id: 54,
