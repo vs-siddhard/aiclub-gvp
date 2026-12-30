@@ -284,7 +284,7 @@ type Event = {
   title: string;
   description: string;
   images?: string[];
-  participants: number;
+  participants?: number;
   tags: string[];
 };
 
@@ -397,9 +397,69 @@ const sampleActivities: Event[] = [
     participants: 100,
     tags: ['AI', 'Tools'],
   },
+  {
+    id: '8',
+    category: 'Workshop',
+    date: 'September 22',
+    year: '2026',
+    title: 'Git & GitHub Workshop',
+    description: 'The AI Club of GVPCE(A) organized a Git & GitHub workshop for 2nd-year CSM students. The hands-on session introduced version control, Git installation and configuration, local repositories, branching and merging, and collaboration through remote GitHub repositories. Venue: B3-403. Time: 12:50 PM–3:20 PM.',
+    images: [
+      'images/activities/2026/git-github-01.jpg',
+      'images/activities/2026/git-github-02.jpg',
+    ],
+    tags: ['Git', 'GitHub', 'Version Control'],
+  },
+  {
+    id: '9',
+    category: 'Workshop',
+    date: 'October 1',
+    year: '2026',
+    title: 'AI Tool Box: Create. Automate. Build. Transform.',
+    description: 'The AI Club of GVPCE(A) organized an AI Tool Box session at the MIC Lab to introduce modern AI tools and their practical applications. Students explored tools for creativity, research, productivity, and problem-solving, and learned how AI can support automation and turn ideas into practical solutions. Time: 12:00 PM–3:20 PM.',
+    images: [
+      'images/activities/2026/ai-toolbox-01.jpg',
+      'images/activities/2026/ai-toolbox-02.jpg',
+      'images/activities/2026/ai-toolbox-03.jpg',
+      'images/activities/2026/ai-toolbox-04.jpg',
+      'images/activities/2026/ai-toolbox-05.jpg',
+    ],
+    tags: ['Artificial Intelligence', 'AI Tools', 'Automation'],
+  },
+  {
+    id: '10',
+    category: 'Workshop',
+    date: 'October 7',
+    year: '2026',
+    title: 'Agentic AI & n8n Hands-on Session',
+    description: 'The AI Club of GVPCE(A) organized an Agentic AI and n8n hands-on session for 2nd-year CSM students at the MIC Lab. Participants explored intelligent systems, n8n workflow automation, and AI-powered solutions, including building a Telegram AI bot by connecting messages, an AI agent, and an automated workflow. Time: 12:00 PM–3:20 PM.',
+    images: [
+      'images/activities/2026/agentic-ai-01.jpg',
+      'images/activities/2026/agentic-ai-02.jpg',
+      'images/activities/2026/agentic-ai-03.jpg',
+      'images/activities/2026/agentic-ai-04.jpg',
+      'images/activities/2026/agentic-ai-05.jpg',
+    ],
+    tags: ['Agentic AI', 'n8n', 'Workflow Automation'],
+  },
+  {
+    id: '11',
+    category: 'Project',
+    date: 'November 2',
+    year: '2026',
+    title: 'Project Expo – CSM 2',
+    description: 'The Department of CSM organized Project Expo – CSM 2 at B4-401, featuring AIML alumni as guests. Students presented and demonstrated innovative projects, applied technical concepts, and exchanged ideas with alumni about project development and real-world applications. Time: 12:50 PM–3:30 PM.',
+    images: [
+      'images/activities/2026/project-expo-01.jpg',
+      'images/activities/2026/project-expo-02.jpg',
+      'images/activities/2026/project-expo-03.jpg',
+      'images/activities/2026/project-expo-04.jpg',
+    ],
+    tags: ['Project Expo', 'Innovation', 'Alumni Interaction'],
+  },
 ];
 
-const years = ['All', '2024', '2025'];
+const years = ['All', '2024', '2025', '2026'];
 
 const categoryColors: Record<string, { bg: string; text: string; icon: string }> = {
   Workshop: { bg: 'from-cyan-400 to-blue-500', text: 'text-cyan-600', icon: 'bg-cyan-100' },
@@ -560,15 +620,17 @@ export default function Activities() {
                           </div>
 
                           <div className="flex items-center justify-between pt-4 border-t border-gray-100 mt-auto">
-                            <div className="flex items-center gap-2">
-                              <div className={`w-10 h-10 rounded-full ${categoryStyle.icon} ${categoryStyle.text} flex items-center justify-center`}>
-                                <FaUsers className="w-5 h-5" />
+                            {activity.participants !== undefined && (
+                              <div className="flex items-center gap-2">
+                                <div className={`w-10 h-10 rounded-full ${categoryStyle.icon} ${categoryStyle.text} flex items-center justify-center`}>
+                                  <FaUsers className="w-5 h-5" />
+                                </div>
+                                <div>
+                                  <p className="text-xs text-gray-500 font-medium">Participants</p>
+                                  <p className="text-sm font-bold text-gray-900">{activity.participants}</p>
+                                </div>
                               </div>
-                              <div>
-                                <p className="text-xs text-gray-500 font-medium">Participants</p>
-                                <p className="text-sm font-bold text-gray-900">{activity.participants}</p>
-                              </div>
-                            </div>
+                            )}
                             
                             <motion.button
                               whileHover={{ scale: 1.05 }}
@@ -650,15 +712,17 @@ export default function Activities() {
                             </div>
 
                             <div className="flex items-center justify-between pt-4 border-t border-gray-100 mt-auto">
-                              <div className="flex items-center gap-2">
-                                <div className={`w-10 h-10 rounded-full ${categoryColors[activities[index + 1].category]?.icon} ${categoryColors[activities[index + 1].category]?.text} flex items-center justify-center`}>
-                                  <FaUsers className="w-5 h-5" />
+                              {activities[index + 1].participants !== undefined && (
+                                <div className="flex items-center gap-2">
+                                  <div className={`w-10 h-10 rounded-full ${categoryColors[activities[index + 1].category]?.icon} ${categoryColors[activities[index + 1].category]?.text} flex items-center justify-center`}>
+                                    <FaUsers className="w-5 h-5" />
+                                  </div>
+                                  <div>
+                                    <p className="text-xs text-gray-500 font-medium">Participants</p>
+                                    <p className="text-sm font-bold text-gray-900">{activities[index + 1].participants}</p>
+                                  </div>
                                 </div>
-                                <div>
-                                  <p className="text-xs text-gray-500 font-medium">Participants</p>
-                                  <p className="text-sm font-bold text-gray-900">{activities[index + 1].participants}</p>
-                                </div>
-                              </div>
+                              )}
                               
                               <motion.button
                                 whileHover={{ scale: 1.05 }}
@@ -707,10 +771,12 @@ export default function Activities() {
                                   <FaCalendar className="w-4 h-4" />
                                   <span className="font-semibold">{activity.date}, {activity.year}</span>
                                 </div>
-                                <div className="flex items-center gap-2">
-                                  <FaUsers className="w-4 h-4" />
-                                  <span className="font-semibold">{activity.participants} participants</span>
-                                </div>
+                                {activity.participants !== undefined && (
+                                  <div className="flex items-center gap-2">
+                                    <FaUsers className="w-4 h-4" />
+                                    <span className="font-semibold">{activity.participants} participants</span>
+                                  </div>
+                                )}
                               </div>
                             </div>
                             <motion.button
