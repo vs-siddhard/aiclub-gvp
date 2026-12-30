@@ -453,139 +453,139 @@ export const teamMembers: TeamMember[] = [
     imageUrl: ''
   },
   {
-    id: 56,
-    name: 'Yeddu Tejaswani',
-    role: 'Lead',
-    category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
-    linkedin: 'https://www.linkedin.com/in/yeddu-tejaswani-a2a615333/',
-    imageUrl: '/images/team/tejaswini.jpg'
-  },
-  {
-    id: 57,
-    name: 'G Sri Sai Harshita',
-    role: 'Lead',
-    category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
-    linkedin: 'https://www.linkedin.com/in/srisaiharshitagollapalli',
-    imageUrl: '/images/team/harshitha.jpg'
-  },
-  {
-    id: 58,
-    name: 'Jetti Ganesh chowdary',
-    role: 'Lead',
-    category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
-    linkedin: '',
-    imageUrl: '/images/team/Jetti Ganesh chowdary.jpg'
-  },
-  {
-    id: 59,
-    name: 'G Shanmukhasai',
-    role: 'Lead',
-    category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
-    linkedin: '',
-    imageUrl: ''
-  },
-  {
-    id: 60,
-    name: 'Bhavya Sadhanala',
-    role: 'Lead',
-    category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
-    linkedin: 'https://www.linkedin.com/in/bhavya-sadhanala-040b82330',
-    imageUrl: '/images/team/bhavya.jpg'
-  },
-  {
-    id: 61,
-    name: 'MDN Sarvani',
-    role: 'Lead',
-    category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
-    linkedin: 'https://www.linkedin.com/in/m-d-n-sarvani-02731b326/',
-    imageUrl: '/images/team/sarvani.jpeg'
-  },
-  {
-    id: 62,
-    name: 'P. Harshini',
-    role: 'Lead',
-    category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
-    linkedin: 'https://www.linkedin.com/in/harshini-pappala-460512343',
-    imageUrl: '/images/team/harshini.jpeg'
-  },
-  {
-    id: 63,
-    name: 'Niharika',
-    role: 'Lead',
-    category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
-    linkedin: 'https://www.linkedin.com/in/niharika-bonela-2aa747357',
-    imageUrl: '/images/team/niharika.jpeg'
-  },
-  {
-    id: 64,
-    name: 'B. Leela Sri SatyaVathi',
-    role: 'Lead',
-    category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
-    linkedin: 'https://www.linkedin.com/in/leela-borra-46837b324',
-    imageUrl: '/images/team/leela.jpg'
-  },
-  {
     id: 65,
     name: 'Reddi Karthika',
-    role: 'Lead',
+    role: 'President',
     category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/reddi-karthika-99281b390',
     imageUrl: '/images/team/karthika.jpeg'
   },
   {
-    id: 66,
-    name: 'Areef',
-    role: 'Lead',
+    id: 56,
+    name: 'Yeddu Tejaswani',
+    role: 'Secretary',
     category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
-    linkedin: '',
-    imageUrl: ''
+    description: 'Contributes to club initiatives and coordinates with the core team.',
+    linkedin: 'https://www.linkedin.com/in/yeddu-tejaswani-a2a615333/',
+    imageUrl: '/images/team/tejaswini.jpg'
   },
   {
-    id: 67,
-    name: 'Dhanush Meruga',
-    role: 'Lead',
+    id: 69,
+    name: 'M. Adarsh Hanuma Sai',
+    role: 'Treasurer',
     category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: '',
     imageUrl: ''
   },
   {
     id: 68,
     name: 'V S Siddhard',
-    role: 'Lead',
+    role: 'Technical Lead',
     category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
     imageUrl: '/images/team/siddhardh.jpg'
   },
   {
-    id: 69,
-    name: 'M. Adarsh Hanuma Sai',
-    role: 'Lead',
+    id: 63,
+    name: 'Ch. Niharika',
+    role: 'Technical Team',
     category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
+    linkedin: 'https://www.linkedin.com/in/niharika-bonela-2aa747357',
+    imageUrl: '/images/team/niharika.jpeg'
+  },
+  {
+    id: 58,
+    name: 'Jetti Ganesh chowdary',
+    role: 'Technical Team',
+    category: 'core2026leads',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
+    linkedin: '',
+    imageUrl: '/images/team/Jetti Ganesh chowdary.jpg'
+  },
+  {
+    id: 59,
+    name: 'G Shanmukha Sai',
+    role: 'Technical Team',
+    category: 'core2026leads',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: '',
     imageUrl: ''
   },
   {
-    id: 70,
-    name: 'B Mahesh',
-    role: 'Lead',
+    id: 62,
+    name: 'P. Harshini',
+    role: 'Editorial Lead',
     category: 'core2026leads',
-    description: 'Leads club initiatives and coordinates with the core team.',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
+    linkedin: 'https://www.linkedin.com/in/harshini-pappala-460512343',
+    imageUrl: '/images/team/harshini.jpeg'
+  },
+  {
+    id: 70,
+    name: 'B. Mahesh',
+    role: 'Editorial Team',
+    category: 'core2026leads',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/mahesh-bolla-ab5b23358/',
     imageUrl: '/images/team/mahesh.jpg'
+  },
+  {
+    id: 60,
+    name: 'Bhavya Sadhanala',
+    role: 'PR & Media Lead',
+    category: 'core2026leads',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
+    linkedin: 'https://www.linkedin.com/in/bhavya-sadhanala-040b82330',
+    imageUrl: '/images/team/bhavya.jpg'
+  },
+  {
+    id: 57,
+    name: 'G. Sri Sai Harshita',
+    role: 'PR & Media Team',
+    category: 'core2026leads',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
+    linkedin: 'https://www.linkedin.com/in/srisaiharshitagollapalli',
+    imageUrl: '/images/team/harshitha.jpg'
+  },
+  {
+    id: 61,
+    name: 'M.D.N. Sarvani',
+    role: 'Creative Content Lead',
+    category: 'core2026leads',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
+    linkedin: 'https://www.linkedin.com/in/m-d-n-sarvani-02731b326/',
+    imageUrl: '/images/team/sarvani.jpeg'
+  },
+  {
+    id: 71,
+    name: 'M Sirisha',
+    role: 'Creative Content Team',
+    category: 'core2026leads',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
+    linkedin: '',
+    imageUrl: ''
+  },
+  {
+    id: 67,
+    name: 'Dhanush Meruga',
+    role: 'Logistics & Hospitality Lead',
+    category: 'core2026leads',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
+    linkedin: '',
+    imageUrl: ''
+  },
+  {
+    id: 66,
+    name: 'Areef',
+    role: 'Logistics & Hospitality Team',
+    category: 'core2026leads',
+    description: 'Contributes to club initiatives and coordinates with the core team.',
+    linkedin: '',
+    imageUrl: ''
   },
   {
     id: 36,
