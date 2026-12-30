@@ -504,7 +504,7 @@ export const teamMembers: TeamMember[] = [
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: '',
-    imageUrl: '/images/team/Jetti Ganesh chowdary.jpg'
+    imageUrl: '/images/team/jetti-ganesh-chowdary-profile.jpg'
   },
   {
     id: 59,
