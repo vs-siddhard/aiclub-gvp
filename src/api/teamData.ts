@@ -297,7 +297,7 @@ export const teamMembers: TeamMember[] = [
     category: 'core2026teams',
     description: 'Supports strategic planning and leads club initiatives while coordinating with the core team.',
     linkedin: 'https://www.linkedin.com/in/mohan-sai-sampath-67404a428?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    imageUrl: ''
+    imageUrl: '/images/team/mohan-sai-sampath.jpg'
   },
   {
     id: 39,
@@ -315,7 +315,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Contributes technical expertise to develop and support AI club projects and events.',
     linkedin: 'https://www.linkedin.com/in/chaitanya-palisetty-7b75ab378?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    imageUrl: ''
+    imageUrl: '/images/team/palisetti-chaitanya.jpg'
   },
   {
     id: 41,
@@ -333,7 +333,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Builds solutions and provides technical support for workshops and projects.',
     linkedin: 'https://www.linkedin.com/in/alla-venkata-sri-karthikeya-285b0234a',
-    imageUrl: ''
+    imageUrl: '/images/team/alla-venkata-sri-karthikeya.jpg'
   },
   {
     id: 43,
@@ -351,7 +351,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Reviews and crafts content that communicates club activities effectively to the community.',
     linkedin: 'https://www.linkedin.com/in/jaswanth-thumpati-543464380?utm_source=share_via&utm_content=profile&utm_medium=android',
-    imageUrl: ''
+    imageUrl: '/images/team/thumpati-jaswanth.jpg'
   },
   {
     id: 45,
@@ -369,7 +369,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Produces creative visual and digital content that strengthens the club brand.',
     linkedin: 'https://www.linkedin.com/in/venkumahanti-padmalochan-8514183ab',
-    imageUrl: ''
+    imageUrl: '/images/team/venkumahanti-padmalochan.png'
   },
   {
     id: 47,
@@ -378,7 +378,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Contributes original designs and engaging media for club campaigns and events.',
     linkedin: 'https://www.linkedin.com/in/nischal-kuracha-40b466384',
-    imageUrl: ''
+    imageUrl: '/images/team/kuracha-nischal.jpg'
   },
   {
     id: 48,
@@ -387,7 +387,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Creates compelling content and visuals to highlight club initiatives and achievements.',
     linkedin: 'https://www.linkedin.com/in/sohith-kumar-511a52381?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    imageUrl: ''
+    imageUrl: '/images/team/mara-sohith-kumar.png'
   },
   {
     id: 49,
@@ -396,7 +396,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Coordinates resources, schedules, and operational requirements for club events.',
     linkedin: '',
-    imageUrl: ''
+    imageUrl: '/images/team/bobbadi-vishnu-vardhan.png'
   },
   {
     id: 50,
@@ -405,7 +405,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Supports event planning and ensures logistical arrangements run smoothly.',
     linkedin: '',
-    imageUrl: ''
+    imageUrl: '/images/team/batchu-likith-sai.jpg'
   },
   {
     id: 51,
@@ -414,7 +414,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Assists with event coordination, hospitality, and on-ground operational support.',
     linkedin: 'https://www.linkedin.com/in/thanushya-sree-datti-77230b385',
-    imageUrl: ''
+    imageUrl: '/images/team/datti-thanushya-sree.jpg'
   },
   {
     id: 52,
@@ -423,7 +423,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Organizes logistics and helps deliver a smooth experience for participants and organizers.',
     linkedin: 'https://www.linkedin.com/in/eswara-lakshmi-42976a456',
-    imageUrl: ''
+    imageUrl: '/images/team/lanka-eswaralakshmi.jpg'
   },
   {
     id: 53,
@@ -432,7 +432,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Manages public outreach and promotes club activities through effective media engagement.',
     linkedin: 'https://www.linkedin.com/in/hemanth-sanneganti-5b420038a?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    imageUrl: ''
+    imageUrl: '/images/team/sanneganti-hemanth.jpg'
   },
   {
     id: 54,
@@ -459,7 +459,7 @@ export const teamMembers: TeamMember[] = [
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/reddi-karthika-1229363a6?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    imageUrl: '/images/team/karthika.jpeg'
+    imageUrl: '/images/team/reddi-karthika-2026.png'
   },
   {
     id: 56,
@@ -522,7 +522,7 @@ export const teamMembers: TeamMember[] = [
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/harshini-pappala-460512343?utm_source=share_via&utm_content=profile&utm_medium=member_ios',
-    imageUrl: '/images/team/harshini.jpeg'
+    imageUrl: '/images/team/pappala-harshini.jpg'
   },
   {
     id: 70,
@@ -549,7 +549,7 @@ export const teamMembers: TeamMember[] = [
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/srisaiharshitagollapalli',
-    imageUrl: '/images/team/harshitha.jpg'
+    imageUrl: '/images/team/gollapalli-harshita.jpg'
   },
   {
     id: 61,
@@ -558,7 +558,7 @@ export const teamMembers: TeamMember[] = [
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/m-d-n-sarvani-02731b326?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    imageUrl: '/images/team/sarvani.jpeg'
+    imageUrl: '/images/team/marisetti-sarvani.jpg'
   },
   {
     id: 71,
@@ -567,7 +567,7 @@ export const teamMembers: TeamMember[] = [
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/sirisha-maragada-272707322',
-    imageUrl: '/images/team/sirisha.jpg'
+    imageUrl: '/images/team/maragada-sirisha-2026.jpg'
   },
   {
     id: 67,
