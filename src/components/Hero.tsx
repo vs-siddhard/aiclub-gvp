@@ -470,7 +470,7 @@ import Counter from './Counter';
 import RotatingText from './RotatingText';
 
 const stats = [
-  { icon: FaUsers, value: 50, label: 'Happy Members', suffix: '+' },
+  { icon: FaUsers, value: 150, label: 'Happy Members', suffix: '+' },
   { icon: FaCalendarAlt, value: 6, label: 'Amazing Events', suffix: '+' },
   // { icon: FaProjectDiagram, value: 100, label: 'Cool Projects', suffix: '+' },
 ];
