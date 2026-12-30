@@ -198,7 +198,7 @@ export const teamMembers: TeamMember[] = [
     category: 'core',
     description: 'Building and nurturing our vibrant AI community.',
     linkedin: 'https://www.linkedin.com/in/vssiddhardsai/  ',
-    imageUrl: '/images/team/v-shanmukha-siddhard-sai.jpg'
+    imageUrl: '/images/team/siddhardh.jpg'
   },
   {
     id: 25,
@@ -486,7 +486,7 @@ export const teamMembers: TeamMember[] = [
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/vssiddhardsai/',
-    imageUrl: '/images/team/siddhardh.jpg'
+    imageUrl: '/images/team/v-shanmukha-siddhard-sai.jpg'
   },
   {
     id: 63,
