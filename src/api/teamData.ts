@@ -13,7 +13,7 @@ export const teamMembers: TeamMember[] = [
     id: 4,
     name: 'Dr.A.Ajay Kumar',
     role: 'Associate Professor',
-    category: 'faculty',
+    category: 'pastcoordinators',
     description: 'Specialist in Computer Vision and Deep Learning Research.',
     linkedin: '',
     imageUrl: '/images/team/ajay.jpg'
