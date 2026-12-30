@@ -481,7 +481,7 @@ export const teamMembers: TeamMember[] = [
   },
   {
     id: 68,
-    name: 'V S Siddhard',
+    name: 'V Shanmukha Siddhard Sai',
     role: 'Technical Lead',
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
