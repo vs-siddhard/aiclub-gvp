@@ -491,7 +491,7 @@ export const teamMembers: TeamMember[] = [
   {
     id: 63,
     name: 'Ch. Niharika',
-    role: 'Technical Team',
+    role: 'Technical Lead',
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/niharika-bonela-2aa747357',
@@ -500,7 +500,7 @@ export const teamMembers: TeamMember[] = [
   {
     id: 58,
     name: 'Jetti Ganesh chowdary',
-    role: 'Technical Team',
+    role: 'Technical Lead',
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: '',
@@ -509,7 +509,7 @@ export const teamMembers: TeamMember[] = [
   {
     id: 59,
     name: 'G Shanmukha Sai',
-    role: 'Technical Team',
+    role: 'Technical Lead',
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: '',
@@ -527,7 +527,7 @@ export const teamMembers: TeamMember[] = [
   {
     id: 70,
     name: 'B. Mahesh',
-    role: 'Editorial Team',
+    role: 'Editorial Lead',
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/mahesh-bolla-ab5b23358/',
@@ -545,7 +545,7 @@ export const teamMembers: TeamMember[] = [
   {
     id: 57,
     name: 'G. Sri Sai Harshita',
-    role: 'PR & Media Team',
+    role: 'PR & Media Lead',
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/srisaiharshitagollapalli',
@@ -562,12 +562,12 @@ export const teamMembers: TeamMember[] = [
   },
   {
     id: 71,
-    name: 'M Sirisha',
-    role: 'Creative Content Team',
+    name: 'Maragada Sirisha',
+    role: 'Creative Content Lead',
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
-    linkedin: '',
-    imageUrl: ''
+    linkedin: 'https://www.linkedin.com/in/sirish-maragada-272707322',
+    imageUrl: '/images/team/sirisha.jpg'
   },
   {
     id: 67,
@@ -581,7 +581,7 @@ export const teamMembers: TeamMember[] = [
   {
     id: 66,
     name: 'Areef',
-    role: 'Logistics & Hospitality Team',
+    role: 'Logistics & Hospitality Lead',
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: '',
