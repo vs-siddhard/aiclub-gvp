@@ -312,7 +312,7 @@ export const teamMembers: TeamMember[] = [
     id: 40,
     name: 'Palisetti Chaitanya',
     role: 'Technical Team',
-    category: 'Core Team (2026\u20132027)',
+    category: 'core2026teams',
     description: 'Contributes technical expertise to develop and support AI club projects and events.',
     linkedin: 'https://www.linkedin.com/in/chaitanya-palisetty-7b75ab378?utm_source=share_via&utm_content=profile&utm_medium=member_android',
     imageUrl: '/images/team/palisetti-chaitanya.jpg'
@@ -438,7 +438,7 @@ export const teamMembers: TeamMember[] = [
     id: 54,
     name: 'P Dharma Teja',
     role: 'PR and Media Team',
-    category: 'Core Team (2026\u20132027)',
+    category: 'core2026teams',
     description: 'Supports communications and builds engagement across media and community channels.',
     linkedin: 'https://www.linkedin.com/in/dharma-teja-pasumarthi-533581377?utm_source=share_via&utm_content=profile&utm_medium=member_android',
     imageUrl: ''
