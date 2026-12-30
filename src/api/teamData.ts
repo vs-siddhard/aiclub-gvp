@@ -333,7 +333,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Builds solutions and provides technical support for workshops and projects.',
     linkedin: 'https://www.linkedin.com/in/alla-venkata-sri-karthikeya-285b0234a',
-    imageUrl: '/images/team/alla-venkata-sri-karthikeya.jpg'
+    imageUrl: '/images/team/alla-venkata-sri-karthikeya-profile.jpg'
   },
   {
     id: 43,
