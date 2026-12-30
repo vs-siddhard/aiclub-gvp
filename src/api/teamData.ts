@@ -459,7 +459,7 @@ export const teamMembers: TeamMember[] = [
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/reddi-karthika-1229363a6?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    imageUrl: '/images/team/reddi-karthika-2026.png'
+    imageUrl: '/images/team/reddi-karthika-2026-profile.jpg'
   },
   {
     id: 56,
