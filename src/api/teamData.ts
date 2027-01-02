@@ -294,7 +294,7 @@ export const teamMembers: TeamMember[] = [
     id: 38,
     name: 'Giduturi Mohan Sai Sampath',
     role: 'Vice President',
-    category: 'core2026leads',
+    category: 'core2026teams',
     description: 'Supports strategic planning and leads club initiatives while coordinating with the core team.',
     linkedin: 'https://www.linkedin.com/in/mohan-sai-sampath-67404a428?utm_source=share_via&utm_content=profile&utm_medium=member_android',
     imageUrl: '/images/team/mohan-sai-sampath.jpg'
