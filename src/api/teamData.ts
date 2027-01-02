@@ -294,7 +294,7 @@ export const teamMembers: TeamMember[] = [
     id: 38,
     name: 'Giduturi Mohan Sai Sampath',
     role: 'Vice President',
-    category: 'core2026teams',
+    category: 'core2026leads',
     description: 'Supports strategic planning and leads club initiatives while coordinating with the core team.',
     linkedin: 'https://www.linkedin.com/in/mohan-sai-sampath-67404a428?utm_source=share_via&utm_content=profile&utm_medium=member_android',
     imageUrl: '/images/team/mohan-sai-sampath.jpg'
@@ -333,7 +333,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Builds solutions and provides technical support for workshops and projects.',
     linkedin: 'https://www.linkedin.com/in/alla-venkata-sri-karthikeya-285b0234a',
-    imageUrl: '/images/team/alla-venkata-sri-karthikeya-profile.jpg'
+    imageUrl: '/images/team/alla-venkata-sri-karthikeya.jpg'
   },
   {
     id: 43,
@@ -432,7 +432,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Manages public outreach and promotes club activities through effective media engagement.',
     linkedin: 'https://www.linkedin.com/in/hemanth-sanneganti-5b420038a?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    imageUrl: '/images/team/sanneganti-hemanth-profile.jpg'
+    imageUrl: '/images/team/sanneganti-hemanth.jpg'
   },
   {
     id: 54,
@@ -459,7 +459,7 @@ export const teamMembers: TeamMember[] = [
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/reddi-karthika-1229363a6?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    imageUrl: '/images/team/reddi-karthika-2026-profile.jpg'
+    imageUrl: '/images/team/reddi-karthika-2026.png'
   },
   {
     id: 56,
@@ -468,7 +468,7 @@ export const teamMembers: TeamMember[] = [
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/yeddu-tejaswani-a2a615333/',
-    imageUrl: '/images/team/tejaswini.jpg'
+    imageUrl: '/images/team/yeddu-tejaswani.png'
   },
   {
     id: 69,
@@ -526,12 +526,12 @@ export const teamMembers: TeamMember[] = [
   },
   {
     id: 70,
-    name: 'B. Mahesh',
+    name: 'Bolla Mahesh',
     role: 'Editorial Lead',
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/mahesh-bolla-ab5b23358/',
-    imageUrl: '/images/team/mahesh.jpg'
+    imageUrl: '/images/team/bolla-mahesh.jpg'
   },
   {
     id: 60,
@@ -541,6 +541,15 @@ export const teamMembers: TeamMember[] = [
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: 'https://www.linkedin.com/in/bhavya-sadhanala-040b82330?utm_source=share_via&utm_content=profile&utm_medium=member_android',
     imageUrl: '/images/team/bhavya.jpg'
+  },
+  {
+    id: 72,
+    name: 'Borra Leela Sri SatyaVathi',
+    role: 'PR & Media Lead',
+    category: 'core2026leads',
+    description: 'Coordinates public relations and media outreach for club initiatives.',
+    linkedin: 'https://www.linkedin.com/in/leela-borra-46837b324',
+    imageUrl: '/images/team/leela.jpg'
   },
   {
     id: 57,
@@ -572,11 +581,11 @@ export const teamMembers: TeamMember[] = [
   {
     id: 67,
     name: 'Dhanush Meruga',
-    role: 'Logistics & Hospitality Lead',
+    role: 'Logistics Lead',
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
     linkedin: '',
-    imageUrl: ''
+    imageUrl: '/images/team/dhanush-meruga.jpg'
   },
   {
     id: 66,
