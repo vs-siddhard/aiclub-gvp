@@ -941,7 +941,12 @@ export default function Team() {
                           <img
                             src={member.imageUrl}
                             alt={member.name}
-                            className="w-full h-full object-cover relative z-10"
+                            className={`w-full h-full object-cover relative z-10 ${
+                              member.imageUrl === '/images/team/alla-venkata-sri-karthikeya.jpg' ||
+                              member.imageUrl === '/images/team/reddi-karthika-2026.png'
+                                ? 'object-top'
+                                : ''
+                            }`}
                           />
                         ) : (
                           <div
