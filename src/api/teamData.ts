@@ -342,7 +342,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Creates clear, engaging written content and maintains editorial quality across club communications.',
     linkedin: 'https://www.linkedin.com/in/hiranmai-undefined-669b27448?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    imageUrl: ''
+    imageUrl: '/images/team/dasari-hiranmai.png'
   },
   {
     id: 44,
@@ -396,7 +396,7 @@ export const teamMembers: TeamMember[] = [
     category: 'Core Team (2026\u20132027)',
     description: 'Coordinates resources, schedules, and operational requirements for club events.',
     linkedin: '',
-    imageUrl: '/images/team/bobbadi-vishnu-vardhan.png'
+    imageUrl: ''
   },
   {
     id: 50,
@@ -404,7 +404,7 @@ export const teamMembers: TeamMember[] = [
     role: 'Logistics Team',
     category: 'Core Team (2026\u20132027)',
     description: 'Supports event planning and ensures logistical arrangements run smoothly.',
-    linkedin: '',
+    linkedin: 'https://www.linkedin.com/in/likith-sai-batchu-8181b3382?utm_source=share_via&utm_content=profile&utm_medium=member_android',
     imageUrl: '/images/team/batchu-likith-sai.jpg'
   },
   {
@@ -584,7 +584,7 @@ export const teamMembers: TeamMember[] = [
     role: 'Logistics Lead',
     category: 'core2026leads',
     description: 'Contributes to club initiatives and coordinates with the core team.',
-    linkedin: '',
+    linkedin: 'https://www.linkedin.com/in/meruga-dhanush-9330a0333/?lipi=urn%3Ali%3Apage%3Ap_mwlite_feed%3BHZkO7184TQezOVmXmSAdiQ%3D%3D',
     imageUrl: '/images/team/dhanush-meruga.jpg'
   },
   {
