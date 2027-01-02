@@ -943,7 +943,8 @@ export default function Team() {
                             alt={member.name}
                             className={`w-full h-full object-cover relative z-10 ${
                               member.imageUrl === '/images/team/alla-venkata-sri-karthikeya.jpg' ||
-                              member.imageUrl === '/images/team/reddi-karthika-2026.png'
+                              member.imageUrl === '/images/team/reddi-karthika-2026.png' ||
+                              member.imageUrl === '/images/team/sanneganti-hemanth.jpg'
                                 ? 'object-top'
                                 : ''
                             }`}
